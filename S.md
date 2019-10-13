@@ -1,0 +1,1 @@
+**Software:** Il software, in informatica e in elettronica, è l'insieme delle componenti immateriali (strato logico/intangibile) di un sistema elettronico di elaborazione.
